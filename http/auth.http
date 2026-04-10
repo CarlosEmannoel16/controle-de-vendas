@@ -1,0 +1,31 @@
+@baseUrl = http://localhost:3000/api
+
+### Register
+POST {{baseUrl}}/auth/register
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "John Doe",
+  "email": "john.doe@example.com",
+  "password": "StrongPass123!"
+}
+
+### Login - Retorna token e refreshToken em data.token e data.refreshToken
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+Accept: application/json 
+
+{
+  "email": "john.doe@example.com",
+  "password": "StrongPass123!"
+}
+
+### Refresh Token - Cole o valor de data.refreshToken da resposta do Login acima
+POST {{baseUrl}}/auth/refresh
+Content-Type: application/json
+Accept: application/json
+
+{
+  "refreshToken": "COLE_O_VALOR_DE_data.refreshToken_DO_LOGIN_ACIMA"
+}

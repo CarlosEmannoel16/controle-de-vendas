@@ -1,0 +1,38 @@
+@baseUrl = http://localhost:3000/api
+@token = COLE_SEU_TOKEN_AQUI
+
+### Create Product (Auth)
+POST {{baseUrl}}/products
+Authorization: Bearer {{token}}
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "Product A",
+  "price": 99.9
+}
+
+### List Products (Auth)
+GET {{baseUrl}}/products
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Get Product By Id (Auth)
+GET {{baseUrl}}/products/PRODUCT_ID_AQUI
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Update Product (Auth)
+PUT {{baseUrl}}/products/PRODUCT_ID_AQUI
+Authorization: Bearer {{token}}
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "Product A Updated"
+}
+
+### Delete Product (Auth)
+DELETE {{baseUrl}}/products/PRODUCT_ID_AQUI
+Authorization: Bearer {{token}}
+Accept: application/json

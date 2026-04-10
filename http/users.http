@@ -1,0 +1,38 @@
+@baseUrl = http://localhost:3000/api
+@token = COLE_SEU_TOKEN_AQUI
+
+### Create User (Auth)
+POST {{baseUrl}}/users
+Authorization: Bearer {{token}}
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "Jane User",
+  "email": "jane.user@example.com"
+}
+
+### List Users (Auth)
+GET {{baseUrl}}/users
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Get User By Id (Auth)
+GET {{baseUrl}}/users/USER_ID_AQUI
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Update User (Auth)
+PUT {{baseUrl}}/users/USER_ID_AQUI
+Authorization: Bearer {{token}}
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "Jane User Updated"
+}
+
+### Delete User (Auth)
+DELETE {{baseUrl}}/users/USER_ID_AQUI
+Authorization: Bearer {{token}}
+Accept: application/json
